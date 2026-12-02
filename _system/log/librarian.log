@@ -195,3 +195,5 @@ error: Please commit or stash them.
 2026-11-30 06:01:04 END rc=1
 Not logged in · Please run /login
 
+2026-12-01 06:01:00 skipped: inbox empty, last run 0d ago
+2026-12-02 06:01:01 skipped: inbox empty, last run 1d ago
