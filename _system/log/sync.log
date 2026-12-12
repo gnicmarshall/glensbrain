@@ -960,3 +960,9 @@ error: Please commit or stash them.
 error: cannot pull with rebase: You have unstaged changes.
 error: Please commit or stash them.
 2026-12-12 08:06:49 PULL FAILED — resolve manually (git status)
+2026-12-12 08:36:49 committed
+error: cannot pull with rebase: You have unstaged changes.
+error: Please commit or stash them.
+2026-12-12 08:36:49 PULL FAILED — resolve manually (git status)
+You have not agreed to the Xcode license agreements. Please run 'sudo xcodebuild -license' from within a Terminal window to review and agree to the Xcode and Apple SDKs license.
+2026-12-12 09:06:50 PULL FAILED — resolve manually (git status)
