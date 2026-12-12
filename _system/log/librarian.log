@@ -219,3 +219,6 @@ error: Please commit or stash them.
 2026-12-09 06:00:10 END rc=1
 Not logged in · Please run /login
 
+2026-12-12 07:47:18 START inbox=0 days_since=3
+error: cannot pull with rebase: You have unstaged changes.
+error: Please commit or stash them.
