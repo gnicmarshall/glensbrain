@@ -1034,3 +1034,7 @@ error: Please commit or stash them.
 error: cannot pull with rebase: You have unstaged changes.
 error: Please commit or stash them.
 2026-12-12 21:17:22 PULL FAILED — resolve manually (git status)
+2026-12-12 21:47:22 committed
+error: cannot pull with rebase: You have unstaged changes.
+error: Please commit or stash them.
+2026-12-12 21:47:22 PULL FAILED — resolve manually (git status)
